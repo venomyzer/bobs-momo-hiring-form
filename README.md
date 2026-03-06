@@ -1,4 +1,4 @@
-<img src="./form/src/assets/logo.png" alt="Logo" width="100" height="100" align="left" style="margin-top: 15px; margin-right: 20px;">
+<img src="src/assets/logo.png" alt="Logo" width="100" height="100" align="left" style="margin-top: 15px; margin-right: 20px;">
 
 # Bob's MoMo — Hiring Form
 
