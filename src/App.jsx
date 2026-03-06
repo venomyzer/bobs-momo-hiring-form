@@ -104,7 +104,7 @@ export default function App() {
                             </div>
                         </div>
                         <h1
-                            className="text-3xl font-extrabold text-yellowb leading-tight"
+                            className="text-3xl font-extrabold text-y   ellowb leading-tight"
                             style={{ fontFamily: "'Bricolage Grotesque', sans-serif" }}
                         >
                             Social Media Manager
